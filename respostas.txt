@@ -1,0 +1,206 @@
+Respostas das questões
+
+PARTE 1 – MODELO CASCATA
+Projeto: Sistema de Pedidos Online
+
+1. DEFINIÇÃO DO PROBLEMA
+
+Desenvolver um sistema simples de pedidos online capaz de:
+- cadastrar cliente;
+- cadastrar produtos;
+- criar pedido;
+- associar um cliente ao pedido;
+- associar múltiplos produtos ao pedido;
+- calcular o total do pedido;
+- exibir um resumo do pedido.
+
+Objetivo:
+Permitir o registro de um pedido com cliente e produtos, apresentando o valor total calculado.
+
+Usuário:
+- Atendente / operador do sistema
+
+Resultado esperado:
+Criar 1 cliente, 2 produtos e 1 pedido, associar os dados e exibir o resumo com o total correto.
+
+2. ANÁLISE
+
+Entidades identificadas:
+- Cliente
+- Produto
+- Pedido
+
+Atributos principais:
+
+Cliente
+- Id
+- Nome
+- Email
+
+Produto
+- Id
+- Nome
+- Preco
+
+Pedido
+- Numero
+- Cliente
+- Lista de produtos
+- Total (calculado)
+
+Relacionamentos:
+- Um pedido possui 1 cliente
+- Um pedido possui vários produtos
+
+Requisitos funcionais:
+1. Cadastrar cliente
+2. Cadastrar produtos
+3. Criar pedido
+4. Adicionar produtos ao pedido
+5. Calcular total do pedido
+6. Exibir resumo do pedido
+
+3. PROJETO (MODELAGEM)
+
+Classes planejadas:
+- Cliente
+- Produto
+- Pedido
+
+Métodos principais:
+- AdicionarProduto()
+- CalcularTotal()
+- ExibirResumo()
+
+Estrutura lógica:
+A classe Pedido é a classe central, pois se relaciona com Cliente e com a lista de Produtos.
+
+4. IMPLEMENTAÇÃO (DESCRIÇÃO)
+
+A implementação foi planejada em C# com classes separadas para Cliente, Produto e Pedido.
+
+Fluxo de execução:
+1. Criar um cliente
+2. Criar produtos
+3. Criar pedido associado ao cliente
+4. Adicionar produtos ao pedido
+5. Calcular total
+6. Exibir resumo no console
+
+5. TESTES (VALIDAÇÃO)
+
+Cenário de teste:
+- Cliente: Maria Silva
+- Produto 1: Teclado – R$ 120,00
+- Produto 2: Mouse – R$ 80,00
+
+Total esperado:
+R$ 200,00
+
+Resultado esperado:
+Exibição correta do resumo do pedido com cliente, produtos e total.
+
+6. QUESTÕES – MODELO CASCATA
+
+a) Descrevam exatamente a ordem em que vocês trabalharam no projeto.
+
+A ordem seguida foi:
+1. Definição do problema
+2. Análise
+3. Projeto/modelagem
+4. Implementação
+5. Testes
+6. Documentação final
+
+Essa sequência segue a lógica do modelo Cascata, em que uma fase é concluída antes do início da próxima.
+
+b) Explique como foi garantido que uma fase estava concluída antes de iniciar a próxima.
+
+Foi feito por critérios de conclusão em cada etapa:
+- Definição: problema e objetivo descritos
+- Análise: entidades, atributos e requisitos identificados
+- Projeto: classes e métodos definidos
+- Implementação: somente após a modelagem
+- Testes: somente após o código pronto
+
+Assim, cada fase teve uma saída definida antes do avanço para a etapa seguinte.
+
+c) Caso o cliente solicitasse alteração após a implementação, qual seria o procedimento correto dentro do modelo Cascata?
+
+No modelo Cascata, a alteração deve ser registrada formalmente e analisada quanto ao impacto.
+Depois disso, é necessário retornar às fases afetadas (análise e/ou projeto), atualizar a documentação, reimplementar a parte alterada e retestar o sistema.
+
+Isso ocorre porque mudanças tardias no Cascata tendem a gerar retrabalho.
+
+PARTE 2 – MODELO INCREMENTAL
+Projeto: Sistema de Loja Virtual
+
+VISÃO GERAL
+
+O sistema foi dividido em incrementos funcionais, de forma que cada entrega adiciona valor ao cliente.
+
+INCREMENTO 1 – CARRINHO DE COMPRAS
+
+Funcionalidades entregues:
+- Classe Produto
+- Classe Carrinho
+- Adicionar produtos ao carrinho
+- Calcular total do carrinho
+
+Valor entregue:
+O cliente já consegue montar um carrinho e visualizar o total, mesmo sem a funcionalidade de pagamento.
+
+INCREMENTO 2 – PAGAMENTO
+
+Funcionalidades adicionadas:
+- Classe Pagamento
+- Tipo de pagamento (ex.: PIX, Cartão, Boleto)
+- Processamento de pagamento
+- Integração do pagamento com o total do carrinho
+
+Valor entregue:
+O sistema passa a permitir a finalização da compra com base no valor calculado no carrinho.
+
+QUESTÕES – MODELO INCREMENTAL
+
+a) Cada incremento gerou uma entrega funcional ao cliente? Explique.
+
+Sim.
+
+- O Incremento 1 já entregou uma funcionalidade útil: carrinho com adição de produtos e cálculo do total.
+- O Incremento 2 ampliou a funcionalidade com o pagamento integrado.
+
+Cada etapa gerou uma entrega utilizável, característica do modelo Incremental.
+
+b) O modelo incremental facilita mudanças? Justifique.
+
+Sim.
+O modelo incremental facilita mudanças porque o sistema é desenvolvido e entregue em partes menores. Isso permite:
+- feedback mais cedo;
+- ajustes em incrementos futuros;
+- menor impacto de alterações;
+- redução de retrabalho em comparação com uma entrega única ao final.
+
+COMPARAÇÃO – CASCATA x INCREMENTAL
+
+a) Em qual modelo o sistema começou a gerar valor mais rapidamente?
+
+No modelo Incremental, porque já no primeiro incremento há uma entrega funcional (carrinho com total).
+
+No Cascata, o valor normalmente aparece mais ao final, após todas as fases.
+
+b) Em qual modelo o risco é identificado mais cedo?
+
+No modelo Incremental, porque as entregas parciais permitem testar e receber feedback cedo, identificando problemas antes da conclusão total do sistema.
+
+c) O que é mais importante: seguir o modelo rigorosamente ou entregar valor?
+
+Os dois são importantes, mas o modelo deve ser usado como meio para entregar valor com organização e qualidade.
+
+Em contexto acadêmico, seguir o modelo rigorosamente é importante para demonstrar entendimento.
+Em contexto real, entregar valor ao cliente com controle e qualidade tende a ser o objetivo principal.
+
+CONCLUSÃO
+
+A atividade mostrou diferenças práticas entre os modelos Cascata e Incremental.
+O Cascata oferece maior sequência e controle formal de fases, enquanto o Incremental permite entregas progressivas, feedback antecipado e evolução mais flexível do sistema.
