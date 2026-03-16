@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ex2-3-4-5-6/ex2-3-4-5-6.csproj" />
+  <Project Path="ex1JSON-API.csproj" />
+</Solution>

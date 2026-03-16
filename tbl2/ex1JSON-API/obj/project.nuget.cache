@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "XX85Peedn/k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Gabriel Pedroso\\Desktop\\POO2TBL\\tbl2\\ex1JSON-API\\ex1JSON-API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Gabriel Pedroso\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
